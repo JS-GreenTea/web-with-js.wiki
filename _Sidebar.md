@@ -3,6 +3,6 @@
   <details>
     <summary> 📋 Metting Log </summary>
     <ul>
-      <li><a href="">220405</a></li>
+      <li><a href="https://github.com/JS-GreenTea/web-with-js/wiki/220405">220405</a></li>
     </ul>
   </details>
